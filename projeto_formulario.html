@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>projeto formulário</title>
+	<link rel="icon" type="imagem/png" sizes="50x50"href="game.ico"> 
+    <style>
+    	body{
+    		    font-family:Century Gothic;
+    		    font-size: 20px ;
+    	    }
+    </style>
+</head>
+<body bgcolor="#CACACA">
+
+<form name="cadastro" method="post" action="cadastro.php">	
+	<center>
+       <h1><u>Solicitação de informações em nossos produtos</u></h1> 
+    </center>
+       <h2><i>Preencha o formulário para entendermos melhor as suas dúvidas.</i></h2>
+<br>
+
+Digite seu nome:  <input size="40" type="text" name="nome">     Digite seu e-mail:  <input size="40" type="text" name="email">     Telefone+DDD(Whats-App):  <input size="40" type="numbers" name="telefone"> 
+<br><br>
+<table border="0" width="100" height="100" align="right">
+	<tr>
+		<td bgcolor=""><img src="crash5.png" width="500" height="500"></td>
+	</tr>	
+</table>
+Quais dos produtos você tem interesse?(selecione mais de um).<br><br>
+<input type="checkbox" name="Playstation1">Playstation 1<br>
+<input type="checkbox" name="Playstation2">Playstation 2<br>
+<input type="checkbox" name="Playstation3">Playstation 5<br>
+<input type="checkbox" name="atari">Atari<br>
+<input type="checkbox" name="Nintendo 64">Nintendo 64<br>
+<input type="checkbox" name="PC gamer">PC Gamer<br>
+<input type="checkbox" name="Xbox one s">Xbox One S<br>
+<input type="checkbox" name="Xbox 360">Xbox 360<br><br>
+
+
+
+Tem ou já teve consoles similares?<br><br>
+<input type="radio" name="similares">Sim<br>
+<input type="radio" name="similares">Não<br>
+<input type="radio" name="similares">Não sei<br><br>
+
+Como descobriu o nosso site?
+<select name="site">
+	<option>Google</option>
+	<option>Youtube</option>
+	<option>Olx</option>
+	<option>Parceiros</option>
+	<option>Outros</option>
+<br><br>
+</select>
+<br><br><br><br><br><br>
+<center>
+Agora esclareça sua dúvida abaixo.<br>
+<textarea name="mensagem" cols="80" rows="7" placeholder="Escreva aqui..."></textarea>
+<br>
+<input type="submit" value="Enviar">
+<input type="reset" value="Apagar tudo">
+<br>
+</center>
+
+
+
+
+
+</form>
+
+
+
+</body>
+</html>
